@@ -1,0 +1,25 @@
+<!-- namespace = 매퍼 인터페이스 전체 경로 (이 값으로 MemberMapper.java와 연결) -->
+<!-- namespace = マッパーインターフェースのフルパス（この値で MemberMapper.java と接続） -->
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- MyBatis 매퍼 문서 형식 선언 (항상 똑같이 씀) -->
+<!DOCTYPE mapper
+		PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+		"https://mybatis.org/dtd/mybatis-3-mapper.dtd">
+
+<!-- namespace = AccountMapper.java 전체 경로 (SQL id = 인터페이스 메서드 이름) -->
+<mapper namespace="com.board.mapper.AccountMapper">
+
+	<!-- 폼의 id·password·name + 권한 'User' -->
+	<insert id="insertMember" parameterType="MemberDTO">
+		INSERT INTO users (id, password, name, role)
+		VALUES (#{id}, #{password}, #{name}, 'User')
+	</insert>
+
+	<!-- 아이디와 비밀번호가 모두 맞아야 삭제 -->
+	<delete id="deleteMember" parameterType="MemberDTO">
+		DELETE FROM users
+		WHERE id = #{id}
+		AND password = #{password}
+	</delete>
+
+</mapper>

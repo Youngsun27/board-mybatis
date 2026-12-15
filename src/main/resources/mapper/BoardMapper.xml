@@ -16,7 +16,7 @@
 		       TO_CHAR(regdate, 'YYYY-MM-DD') AS regDate, cnt
 		  FROM board
 		 ORDER BY seq DESC
-	</select>
+	</select>D
 
 	<!-- 글 하나: #{seq} → ? 자리에 글 번호가 안전하게 들어감 -->
 	<!-- 投稿1件：#{seq} → ? の位置に投稿番号が安全に入る -->
