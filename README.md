@@ -23,5 +23,8 @@ mvn spring-boot:run
 
 # 3) アクセス（접속）
 http://localhost:8080/biz/login
+
+ID : sakura
+PW : 1234
 ```
 ```
