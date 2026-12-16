@@ -1,8 +1,4 @@
-
 <?xml version="1.0" encoding="UTF-8"?>
-
-<!-- MyBatis 매퍼 문서 형식 선언 (항상 똑같이 씀) -->
-<!-- MyBatisマッパー文書の形式を宣言（いつも同じように書く） -->
 <!DOCTYPE mapper
   PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
   "https://mybatis.org/dtd/mybatis-3-mapper.dtd">
@@ -15,7 +11,7 @@
     <!-- ログイン：id = メソッド名、#{id} → ? の位置に値が安全に入る（SQLインジェクション防止） -->
     <select id="getMember" parameterType="MemberDTO" resultType="MemberDTO">
         SELECT id, password, name, role
-          FROM member
+          FROM users
          WHERE id = #{id}
            AND password = #{password}
     </select>

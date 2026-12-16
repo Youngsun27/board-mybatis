@@ -71,7 +71,18 @@
             <version>19.24.0.0</version>
             <scope>runtime</scope>
         </dependency>
+
+
+    <!-- 오라클 한글 문자 집합(KO16MSWIN949) 지원 -->
+    <dependency>
+        <groupId>com.oracle.database.nls</groupId>
+        <artifactId>orai18n</artifactId>
+        <version>19.24.0.0</version>
+        <scope>runtime</scope>
+    </dependency>
+
     </dependencies>
+
 
     <build>
         <plugins>

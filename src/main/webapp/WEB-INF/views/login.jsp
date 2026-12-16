@@ -6,29 +6,29 @@
 <%-- JSTLタグの使用を宣言（c:out、c:if など） --%>
 <%@ taglib prefix="c" uri="jakarta.tags.core" %>
 <!DOCTYPE html>
-<html>
+<html lang="ja">
 <head>
 <meta charset="UTF-8">
-<title>로그인</title>
+<title>ログイン</title>
 </head>
 <body>
 <div align="center">
 
-	<h1>로그인</h1>
+    <h1>ログイン</h1>
 
-	<%-- 로그인 폼: POST /login 으로 id, password 전송 → MemberController.login() --%>
-	<%-- ログインフォーム：POST /login へ id、password を送信 → MemberController.login() --%>
-	<form action="login" method="post">
-		<input type="text" name="id" placeholder="아이디"><br>
-		<input type="password" name="password" placeholder="비밀번호"><br>
-		<input type="submit" value="로그인">
-	</form>
+    <%-- 로그인 폼: POST /login 으로 id, password 전송 → MemberController.login() --%>
+    <%-- ログインフォーム：POST /login へ id、password を送信 → MemberController.login() --%>
+    <form action="login" method="post">
+       <input type="text" name="id" placeholder="ID"><br>
+       <input type="password" name="password" placeholder="パスワード"><br>
+       <input type="submit" value="ログイン">
+    </form>
 
-	<%-- 오류 메시지가 있을 때만 빨간 글씨로 출력 (컨트롤러가 model에 넣은 error) --%>
-	<%-- エラーメッセージがある時だけ赤い文字で出力（コントローラーがmodelに入れた error） --%>
-	<c:if test="${not empty error}">
-		<p style="color:red"><c:out value="${error}" /></p>
-	</c:if>
+    <%-- 오류 메시지가 있을 때만 빨간 글씨로 출력 (컨트롤러가 model에 넣은 error) --%>
+    <%-- エラーメッセージがある時だけ赤い文字で出力（コントローラーがmodelに入れた error） --%>
+    <c:if test="${not empty error}">
+       <p style="color:red"><c:out value="${error}" /></p>
+    </c:if>
 
 </div>
 </body>
