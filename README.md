@@ -26,5 +26,8 @@ http://localhost:8080/biz/login
 
 ID : sakura
 PW : 1234
+
+# Maven リロード
+Ctrl + Shift + O  (英語の O, Windows の 場合)
 ```
 ```
